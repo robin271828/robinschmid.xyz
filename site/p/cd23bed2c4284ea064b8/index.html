@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Project planet · Robin Schmid</title>
+    <link rel="icon" href="../../assets/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="stage" aria-label="Rotating project planet"></canvas>
+    <div id="pins"></div>
+    <header>
+      <a class="brand" href="profile.html" target="_top"
+        ><img src="../../assets/profile.jpg" alt="" width="30" height="30" />robin e schmid</a
+      >
+      <button id="back" hidden>← Planet</button>
+      <button id="index">Projects <span>↓</span></button>
+    </header>
+    <main hidden>
+      <div class="summary">
+        <div id="meta"></div>
+        <h1>
+          <button id="about" aria-haspopup="dialog">
+            <span id="title"></span><span aria-hidden="true">↗</span>
+          </button>
+        </h1>
+        <div id="caption"></div>
+      </div>
+    </main>
+    <footer>
+      <nav aria-label="Tour">
+        <button id="prev" aria-label="Previous project" title="Previous project">←</button>
+        <button id="play" aria-label="Pause" title="Pause">Ⅱ</button>
+        <button id="replay" hidden aria-label="Replay" title="Replay">↺</button>
+        <button id="mode" hidden aria-pressed="false"></button>
+        <button id="start">Visit ROAM</button>
+        <button id="next" aria-label="Next project" title="Next project">→</button>
+        <a id="expand" href="./" target="_top" aria-label="Full view" title="Full view">⤢</a>
+      </nav>
+    </footer>
+    <dialog aria-labelledby="heading">
+      <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+      <h2 id="heading">Projects</h2>
+      <section id="content"></section>
+    </dialog>
+    <p id="loading" role="status">Loading planet…</p>
+    <noscript
+      >JavaScript is required for the interactive tour.
+      <a href="../../projects/projects.json">Read project descriptions</a></noscript
+    >
+    <script type="module" src="main.js?v=2"></script>
+  </body>
+</html>
