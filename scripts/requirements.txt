@@ -1,0 +1,3 @@
+# The scrapers themselves use the standard library.
+anthropic>=2.8,<3   # only for the optional Claude summaries
+pymupdf>=1.26,<3    # cuts a paper's figure from its PDF when its arXiv HTML version has none
